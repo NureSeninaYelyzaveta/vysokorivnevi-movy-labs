@@ -1,0 +1,21 @@
+{
+    "students": [
+        {
+            "name": "Олена",
+            "age": 20,
+            "course": "Бакалавр"
+        },
+        {
+            "name": "Іван",
+            "age": 22,
+            "course": "Бакалавр"
+        },
+        {
+            "name": "Марія",
+            "age": 21,
+            "course": "Бакалавр"
+        }
+    ],
+    "university": "Kyiv University",
+    "year": 2026
+}

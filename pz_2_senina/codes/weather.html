@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Прогноз погоди</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #e0f7fa;
+            color: #00796b;
+            text-align: center;
+            padding: 50px;
+        }
+        #weather {
+            background-color: #b2dfdb;
+            border-radius: 10px;
+            padding: 20px;
+            display: inline-block;
+        }
+        h1 {
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Поточна погода</h1>
+    <div id="weather">
+        Завантаження даних...
+    </div>
+
+    <script>
+        
+        const apiKey = '5068055827c93aa4821657c8a5b0a062';
+        const city = 'Kyiv';
+        const url = `https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=${apiKey}&units=metric&lang=uk`;
+
+        fetch(url)
+            .then(response => {
+                if (!response.ok) {
+                    throw new Error("Помилка мережі");
+                }
+                return response.json();
+            })
+            .then(data => {
+                const temp = data.main.temp;
+                const description = data.weather[0].description;
+
+                document.getElementById('weather').innerHTML = `
+                    <p>Місто: ${city}</p>
+                    <p>Температура: ${temp} °C</p>
+                    <p>Стан погоди: ${description}</p>
+                `;
+            })
+            .catch(error => {
+                document.getElementById('weather').innerHTML = `
+                    <p>Не вдалося отримати дані про погоду.</p>
+                    <p>${error}</p>
+                `;
+            });
+    </script>
+</body>
+</html>
