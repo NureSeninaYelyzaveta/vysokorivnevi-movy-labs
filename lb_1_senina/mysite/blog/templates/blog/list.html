@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Статті</title>
+     {% load static %}
+    <link rel="stylesheet" href="{% static 'blog/style.css' %}">
+</head>
+<body>
+ 
+<h1>Статьи</h1>
+
+<div class="sort-buttons">
+    <a href="?sort=date">Сортувати по даті</a>
+    <a href="?sort=comments">Сортувати за коментарями</a>
+    <a href="/categories/">Категорії</a>
+</div>
+
+<hr>
+
+{% for article in articles %}
+    <div class="article">
+        <h2>{{ article.title }}</h2>
+        <p>{{ article.text }}</p>
+        <small>{{ article.published_date }}</small>
+
+        <h4>Комментарі:</h4>
+        {% for comment in article.comment_set.all %}
+            <div class="comment">
+                {{ comment.text }}
+                <a href="{% url 'delete_comment' comment.id %}">Видалити</a>
+            </div>
+        {% empty %}
+            <p>Нема комментарів</p>
+        {% endfor %}
+    </div>
+    <hr>
+{% endfor %}
+
+   
+
+</body>
+</html>

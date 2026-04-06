@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Категорії</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'blog/style.css' %}">
+</head>
+<body>
+
+<h1>Категорії</h1>
+
+<div class="category-list">
+    {% for category in categories %}
+        <div class="category">
+            <h2>{{ category.name }}</h2>
+            <p>{{ category.description }}</p>
+            <small>Кількість статей: {{ category.article_set.count }}</small>
+        </div>
+        <hr>
+    {% endfor %}
+</div>
+
+</body>
+</html>
