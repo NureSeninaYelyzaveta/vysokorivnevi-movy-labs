@@ -1,0 +1,73 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #0f0f0f, #1a1a1a);
+  color: #f1f1f1;
+}
+
+/*  Шапка */
+.app header {
+  background: linear-gradient(90deg, #1f1f1f, #2c2c2c);
+  color: #ffffff;
+  text-align: center;
+  padding: 25px 0;
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+/*  Контейнер карточек */
+.courses-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 40px;
+  gap: 30px;
+}
+
+/*  Карточка */
+.course-card {
+  background: linear-gradient(145deg, #1e1e1e, #2a2a2a);
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.6);
+  padding: 25px;
+  width: 300px;
+  text-align: left;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.course-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.8);
+}
+
+.course-card h2 {
+  margin: 0 0 10px 0;
+  font-size: 22px;
+  color: #ffffff;
+}
+
+.course-card p {
+  margin: 8px 0;
+  color: #cccccc;
+  font-size: 14px;
+}
+
+/*  Кнопка */
+.course-card button {
+  background: linear-gradient(135deg, #ff7a18, #ffb347);
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 12px;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.course-card button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #ff8c2a, #ffc66b);
+}

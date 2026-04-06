@@ -1,0 +1,99 @@
+.course-card {
+    background: linear-gradient(145deg, #1e1e1e, #2a2a2a);
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.6);
+    padding: 20px;
+    width: 300px;
+    text-align: left;
+    color: #f1f1f1;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.8);
+}
+
+.course-card h2 {
+    margin: 0 0 10px 0;
+    font-size: 22px;
+    color: #ffffff;
+}
+
+.course-card p {
+    margin: 6px 0;
+    color: #cccccc;
+    font-size: 14px;
+}
+
+.course-card button {
+    background: linear-gradient(135deg, #ff7a18, #ffb347);
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 12px;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.course-card button:hover {
+    transform: scale(1.05);
+    background: linear-gradient(135deg, #ff8c2a, #ffc66b);
+}
+
+
+.course-card h4 {
+    margin-top: 15px;
+    color: #ffb347;
+}
+
+.course-card p span {
+    color: #ffd700;
+}
+
+/*  Форма */
+.review-form {
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.review-form input {
+    width: 100%;
+    margin-bottom: 8px;
+    padding: 8px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+    background-color: #2f2f2f;
+    color: white;
+}
+
+.review-form input::placeholder {
+    color: #999;
+}
+
+.review-form select {
+    margin-bottom: 8px;
+    padding: 6px;
+    border-radius: 6px;
+    border: none;
+    background-color: #2f2f2f;
+    color: white;
+}
+
+.review-form button {
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+    color: white;
+    border: none;
+    padding: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.review-form button:hover {
+    background: linear-gradient(135deg, #33d6ff, #3399ff);
+}
