@@ -1,0 +1,17 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#F5F6FA"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <Button
+        android:id="@+id/btnLevel1"
+        style="@style/AppButton"
+        android:text="Рівень 1 — Сума чисел"/>
+
+    <Button
+        android:id="@+id/btnCalendar"
+        style="@style/AppButton"
+        android:text="Рівень 2 — Календар подій"/>
+</LinearLayout>

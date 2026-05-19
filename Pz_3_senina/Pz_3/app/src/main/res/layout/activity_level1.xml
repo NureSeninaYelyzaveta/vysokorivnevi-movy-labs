@@ -1,0 +1,31 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#F5F6FA"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <EditText
+        android:id="@+id/et1"
+        style="@style/AppInput"
+        android:hint="Перше число"/>
+
+    <EditText
+        android:id="@+id/et2"
+        style="@style/AppInput"
+        android:hint="Друге число"/>
+
+    <Button
+        android:id="@+id/btnSum"
+        style="@style/AppButton"
+        android:text="Обчислити"/>
+
+    <TextView
+        android:id="@+id/tvResult"
+        android:text="Результат"
+        android:textColor="#1A1A1A"
+        android:textSize="18sp"
+        android:paddingTop="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+</LinearLayout>

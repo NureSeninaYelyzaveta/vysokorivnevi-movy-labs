@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.Pz_2_application"
+        parent="Theme.AppCompat.Light.NoActionBar">
+
+
+        <item name="android:windowBackground">#F5F6FA</item>
+
+
+        <item name="android:textColorPrimary">#1A1A1A</item>
+
+        <item name="android:textColorSecondary">#555555</item>
+
+        <item name="colorAccent">#6C63FF</item>
+
+    </style>
+
+</resources>
